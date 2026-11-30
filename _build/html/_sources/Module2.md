@@ -28,19 +28,19 @@ Various hypotheses exist regarding the origin of life, including hydrothermal ve
 
 ![][image1]
 
-**Figure 2.2.1.**  Artistic reconstruction showing a giant impact during the early formation of the Earth–Moon system. Such an impact, roughly 4.5 billion years ago was thought to result in formation of the moon. Source: https://science.nasa.gov/moon/formation/
+**Figure 2.2.1.**  Artistic reconstruction showing a giant impact during the early formation of the Earth–Moon system. Such an impact, roughly 4.5 billion years ago was thought to result in the formation of the Moon. Source: https://science.nasa.gov/moon/formation/
 
 By 4.4 billion years ago, Earth's core formation was complete, crust formation had begun, and the early atmosphere was outgassed from the interior. Surface temperatures were similar to today, and liquid water at the surface was already present or would follow soon after. The impact rate had drastically decreased. 
 
 ![A screenshot of a computer screenDescription automatically generated][image2]
 
-**Figure 2.2.2.** Artistic reconstruction of the early earth with newly formed moon, and highly volcanic, partially molten early Earth (adapted from Carlson et al. 2014).
+**Figure 2.2.2.** Artistic reconstruction of the early Earth with newly formed Moon, and a highly volcanic, partially molten early Earth (adapted from Carlson et al. 2014).
 
 Early Earth had a significant atmosphere that impacted the formation and stability of oceans. The atmosphere provided essential gases such as CO<sub>2</sub> and N<sub>2</sub>, with CO<sub>2</sub> and perhaps intermittent accumulations of methane (CH<sub>4</sub>) creating a greenhouse effect that helped maintain liquid water on the surface despite the faint young Sun.
 
 ![][image3]
 
-**Figure 2.2.3.**  Different mathematical models have been used to estimate the rate of crustal growth. The models are broadly based on age and radiogenic isotopic data on rocks and minerals (source: Cawood et al. 2013).
+**Figure 2.2.3.**  Different mathematical models have been used to estimate the rate of crustal growth. The models are broadly based on age and radiogenic isotopic data on rocks and minerals (source: Cawood et al., 2013).
 
 GSA Bulletin; January/February 2013; v. 125; no. 1/2; p. 14–32; doi:10.1130/B30722.1; 15 figures.
 
@@ -54,14 +54,14 @@ Credit for the life cycle: NASA/JPL-Caltech DOI·[10.1086/321493](http://dx.doi.
 
 Despite the Sun's reduced luminosity (about 70% of its current output), early Earth maintained warm enough conditions for liquid water thanks to a thick atmosphere rich in greenhouse gases (CO<sub>2</sub> ± CH<sub>4</sub>). 
 
-*Faint Young Sun Paradox:* This concept refers simply to the notion of a warm Earth surface beneath a cool early sun. The key question is how was early Earth able to stay warm enough to support liquid water and early life forms despite receiving significantly less energy from the Sun. The chart depicts the changing amount of solar luminosity over time and specifically the progressive brightening of the sun. In this context, the presence of liquid water (oceans) on Earth’s cold surface beneath a faint early sun demands countering warming effects via high concentrations of greenhouse gases in the atmosphere, CO<sub>2</sub>  in particular.
+*Faint Young Sun Paradox:* This concept refers simply to the notion of a warm Earth surface beneath a cool early Sun. The key question is how was early Earth able to stay warm enough to support liquid water and early life forms despite receiving significantly less energy from the Sun. The chart depicts the changing amount of solar luminosity over time and specifically the progressive brightening of the Sun. In this context, the presence of liquid water (oceans) on Earth’s cold surface beneath a faint early Sun demands counteracting warming effects via high concentrations of greenhouse gases in the atmosphere, CO<sub>2</sub>  in particular.
 
 ![][image5]
 
-**Figure 2.2.5.** Hadean age for a post-magma-ocean zircon confirmed by atom-probe tomography (Valley et al. 2014).  
+**Figure 2.2.5.** Hadean age for a post-magma-ocean zircon confirmed by atom-probe tomography (Valley et al., 2014).  
 
 
-Zircon crystals found in ancient rocks serve as one of the oldest lines of evidence for the presence of liquid water and perhaps oceans on Earth’s surface over 4 billion years ago. These crystals can retain isotopic information that provides clues about the environmental conditions at the time of their formation.  The implication is that early geological activity set the foundation for a stable environment where oceans could exist and favor a habitable world suitable for the beginnings and persistence of life
+Zircon crystals found in ancient rocks serve as one of the oldest lines of evidence for the presence of liquid water and perhaps oceans on Earth’s surface over 4 billion years ago. These crystals can retain isotopic information that provides clues about the environmental conditions at the time of their formation.  The implication is that early geological activity set the foundation for a stable environment where oceans could exist and favor a habitable world suitable for the beginnings and persistence of life.
 
 ### **2.2.2 Origin of Life Scenarios**
 
@@ -73,12 +73,12 @@ Different scenarios for the origin of life include models without exposed land m
 
 ![A diagram of a planetDescription automatically generated][image7]
 
-**Figure 2.2.7.** Approaches for studying the origin of life start from geochemistry and the synthesis of the building blocks of life - a bottom up approach, or they work from the top down, inferring the properties of ancient life. New frameworks are needed to bridge the gap between these to address life’s origins. (Source: Walker et al. 2017). 
+**Figure 2.2.7.** Approaches for studying the origin of life start from geochemistry and the synthesis of the building blocks of life - a bottom-up approach, or they work from the top-down, inferring the properties of ancient life. New frameworks are needed to bridge the gap between these to address life’s origins. (Source: Walker et al. 2017). 
 All models for life’s beginnings demand increasing molecular complexity starting with simple molecules with diverse possible prebiotic origins that combined into more complex building blocks in the absence of life and ultimately provided the foundations for life.
 
 ![][image8]
 
-**Figure 2.2.8.** Formation of complex organic molecules through wet-dry cycling. Repeated cycles can drive condensation reactions between amino acids and hydroxy acids promoting the formation of increasingly complex oligomers and peptide chains (Forsythe et al. 2015).
+**Figure 2.2.8.** Formation of complex organic molecules through wet-dry cycling. Repeated cycles can drive condensation reactions between amino acids and hydroxy acids promoting the formation of increasingly complex oligomers and peptide chains (Forsythe et al., 2015).
 
 These cycles are crucial for the prebiotic chemical reactions that could lead to the formation of complex organic molecules and the origin of life. 
 
@@ -94,7 +94,7 @@ Alkaline hydrothermal vents on early Earth provided the necessary gradients for 
 
 ![A close-up of a coral reefDescription automatically generated][image10]
 
-**Figure 2.2.10.** Hydrothermal vents are rich in geochemistry. A 60 meter (200 feet) tall carbonate carbonate chimney in the field of hydrothermal vents known as the Lost City. This vent site off the Mid-Atlantic ridge boasts alkaline fluids and a site rich with geochemical serpentinization reactions which can fuel rock-powered life. Source: <https://astrobiology.nasa.gov/news/hydrothermal-vents-could-explain-chemical-precursors-to-life/>; credit: NOAA, University of Washington.
+**Figure 2.2.10.** Hydrothermal vents are rich in geochemistry. A 60-meter (200-foot) tall carbonate carbonate chimney in the field of hydrothermal vents known as the Lost City. This vent site off the Mid-Atlantic Ridge boasts alkaline fluids and a site rich with geochemical serpentinization reactions which can fuel rock-powered life. Source: <https://astrobiology.nasa.gov/news/hydrothermal-vents-could-explain-chemical-precursors-to-life/>; credit: NOAA, University of Washington.
 
 #### ***2.2.2b Proton Motive Force*** 
 
@@ -102,7 +102,7 @@ Alkaline vent systems generate proton gradients analogous to those required by m
 
 ![A black and white text on a black backgroundDescription automatically generated][image11]
 
-**Figure 2.2.11.** Hydrothermal vents are rich in proton (pH) gradients which can drive adenosine triphosphase biosysnthesis in living cells.  (boxed text source: Https://www.chegg.com)
+**Figure 2.2.11.** Hydrothermal vents are rich in proton (pH) gradients which can drive adenosine triphosphate biosynthesis in living cells.  (boxed text source: https://www.chegg.com)
 
 
 #### ***2.2.2c Seawater pH and Ion concentration*** 
@@ -111,18 +111,18 @@ Hydrothermal systems where water-rock interactions are pervasive, particularly s
 
 ![A chart showing the temperature of the earthDescription automatically generated with medium confidence][image12]
 
-**Figure 2.2.12.** The pH of seawater has changed over the last millenia. Model simulations show abrupt shifts in the history of life on earth (NOE: Neoproterozoic oxygenation event ; GOE - great oxidation event). Source: Halevy & Bachan, 2017. 
+**Figure 2.2.12.** The pH of seawater has changed over past millennia. Model simulations show abrupt shifts in the history of life on earth (NOE: Neoproterozoic oxygenation event ; GOE: Great Oxidation Event). (Source: Halevy & Bachan, 2017). 
 
 
 Seawater contains high concentrations of ions, which can inhibit the function of enzymes that catalyze key biochemical reactions. Enzymes necessary for forming complex organic molecules can be inhibited by the ionic strength of bulk seawater, making it difficult for reactions to proceed efficiently in such environments.
 
 ![A black and white text on a black backgroundDescription automatically generated][image13]
 
-**Figure 2.2.13.** Discussions of the origins of life and the settings most likely to be suitable are a continuing discussion in the field. This article, Deamer 2021 discusses seawater vs. hot springs and their propensity to foster biomolecule-forming biochemical reactions.  
+**Figure 2.2.13.** Discussions of the origins of life and the settings most likely to be suitable are a continuing discussion in the field. This article, Deamer (2021) discusses seawater vs. hot springs and their propensity to foster biomolecule-forming biochemical reactions.  
 
 #### ***2.2.2d The Phosphorus Problem*** 
 
-Phosphorus availability is considered a limiting factor in many scenarios for the origin of life. Phosphate is central to the origin of life because it is a key component of nucleotides in genetic molecules, phospholipid cell membranes, and energy transfer molecules such as adenosine triphosphate. To incorporate phosphate into biomolecules, prebiotic experiments commonly use molar phosphate concentrations to overcome phosphate’s poor reactivity with organics in water. However, phosphate is generally limited to micromolar levels in the environment because it precipitates with calcium as low solubility apatite minerals (alkaline lake alternative). This disparity between laboratory conditions and environmental constraints is an enigma known as “the phosphate problem.”
+Phosphorus availability is considered a limiting factor in many scenarios for the origin of life. Phosphate is central to the origin of life because it is a key component of nucleotides in genetic molecules, phospholipid cell membranes, and energy transfer molecules such as adenosine triphosphate. To incorporate phosphate into biomolecules, prebiotic experiments commonly use molar phosphate concentrations to overcome phosphate’s poor reactivity with organics in water. However, phosphate is generally limited to micromolar levels in the environment because it precipitates with calcium as low-solubility apatite minerals (alkaline lake alternative). This disparity between laboratory conditions and environmental constraints is an enigma known as “the phosphate problem.”
 
 Reduced phosphorus such as phosphide (P<sub>0</sub>) in the form of the mineral schreibersite, (Fe, Ni)<sub>3</sub>P, has been found to be highly reactive. When wetted, schreibersite forms hydrous, activated phosphate capable of forming key basic organic molecules. Thus, schreibersite is one commonly accepted source of phosphate for the terrestrial prebiotic synthesis of essential organic phosphate molecules. 
 
@@ -132,19 +132,19 @@ Schreibersite is a common accessory mineral within some classes of meteorites an
 
 *![A screenshot of a computerDescription automatically generated][image14]*
 
-**Figure 2.2.14.** Models of phosphorus in Enceladus’s plume at different pHs as detected by the Cassini spacecraft’s Cosmic Dust Analyzer (Postberg et al. 2020). 
+**Figure 2.2.14.** Models of phosphorus in Enceladus’s plume at different pHs as detected by the Cassini spacecraft’s Cosmic Dust Analyzer (Postberg et al., 2020). 
 
-This passage from a *Nature* 2020 article highlights the presence of bioavailable phosphorus in Enceladus’s Ocean, as detected by Cassini’s Cosmic Dust Analyzer. This discovery suggests that the phosphorus concentrations in Enceladus’s Ocean are significantly higher than those in Earth’s oceans, providing promising conditions for supporting life. The chemical reaction, hydroxyapatite \+ 5CO<sub>3</sub><sup>2–</sup> \+ H<sup>+</sup> ↔ calcite \+ 3PO<sub>4</sub><sup>3–</sup> \+ H<sub>2</sub>O, illustrates a potential mechanism for phosphorus release, further emphasizing the habitability potential of Enceladus. These details provide an understanding of the phosphorus problem and its implications for life on OWs.
+This passage from a *Nature* 2020 article highlights the presence of bioavailable phosphorus in Enceladus’s Ocean, as detected by Cassini’s Cosmic Dust Analyzer. This discovery suggests that the phosphorus concentrations in Enceladus’s Ocean are significantly higher than those in Earth’s oceans, providing promising conditions for supporting life. The chemical reaction, hydroxyapatite \+ 5CO<sub>3</sub><sup>2–</sup> \+ H<sup>+</sup> ↔ calcite \+ 3PO<sub>4</sub><sup>3–</sup> \+ H<sub>2</sub>O, illustrates a potential mechanism for phosphorus release, further emphasizing the habitability potential of Enceladus. These details provide an understanding of the phosphorus problem and its implications for life on ocean worlds (OWs).
 
 ### **2.2.3 Pathways of Nutrient Cycling and Energy Flow** 
 
 #### *2.2.3a Seafloor weathering and modes of seafloor weathering resurfacing:* 
 
-The article "Nutrient Supply to Planetary Biospheres from Anoxic Weathering of Mafic Oceanic Crust" in Geophysical Research Letters examine how anoxic weathering of mafic (magnesium and iron-rich) oceanic crust releases essential nutrients like phosphorus and iron. These nutrients are critical for biological processes and are released through chemical reactions involving water and minerals in oxygen-free environments. This process is crucial for sustaining nutrient supply and biological productivity, especially in ocean worlds or early Earth scenarios where other nutrient sources may be limited. The study highlights that similar anoxic weathering processes on planets or moons like Europa and Enceladus could create nutrient-rich environments conducive to life. The interaction between geophysical processes, such as tectonic activity, and geochemical cycles, including seafloor weathering, plays a vital role in maintaining nutrient supply and supporting sustained habitability over geological timescales. 
+The article "Nutrient Supply to Planetary Biospheres from Anoxic Weathering of Mafic Oceanic Crust" in Geophysical Research Letters examines how anoxic weathering of mafic (magnesium and iron-rich) oceanic crust releases essential nutrients like phosphorus and iron. These nutrients are critical for biological processes and are released through chemical reactions involving water and minerals in oxygen-free environments. This process is crucial for sustaining nutrient supply and biological productivity, especially in ocean worlds or early Earth scenarios where other nutrient sources may be limited. The study highlights that similar anoxic weathering processes on planets or moons like Europa and Enceladus could create nutrient-rich environments conducive to life. The interaction between geophysical processes, such as tectonic activity, and geochemical cycles, including seafloor weathering, plays a vital role in maintaining nutrient supply and supporting sustained habitability over geological timescales. 
 
 ![A screenshot of a computerDescription automatically generated][image15]
 
-**Figure  2.2.15.**  Water rock weathering reactions were tested under anoxic conditions between ocean and the crust. Such reactions could potential support elements (e.g., P) required for life (Syverson et al. 2021).**
+**Figure  2.2.15.**  Water rock weathering reactions were tested under anoxic conditions between ocean and the crust. Such reactions could potentially support elements (e.g., P) required for life (Syverson et al., 2021).
 
 #### ***2.2.3b Ocean Chemistry: Surface-ocean exchange*** 
 
@@ -154,7 +154,7 @@ Surface-ocean exchange refers to the dynamic processes that transfer materials, 
 
 ![A black and white text on a black backgroundDescription automatically generated][image16]
 
-**Figure 2.2.16.** The potential exists for ocean world surface exchange possibly of oxidants and other elements that could facilitate life with the underlying oceans. The manuscript by Carnahan et al. 2022 models such exchange timescales and the implications for Europa’s ocean.
+**Figure 2.2.16.** The potential exists for ocean world surface exchange possibly of oxidants and other elements that could facilitate life with the underlying oceans. The manuscript by Carnahan et al., 2022 models such exchange timescales and the implications for Europa’s ocean.
 
 This process facilitates the exchange of surface materials with the deeper ocean, enhancing nutrient dynamics. The transported materials may include essential nutrients and potential biological compounds that are crucial for sustaining life. The sinking melt chambers can introduce surface-derived chemical species into the ocean, which could affect the ocean's chemistry and biological potential. 
 
@@ -174,7 +174,7 @@ The availability of trace metals essential for enzymatic functions, such as iron
 
 ![A diagram of the ocean oxygenationDescription automatically generated][image18]
 
-**Figure 2.2.18.** The redox conditions in Earth’s ocean play a central role in determining the availability of trace metals necessary for enzymatic functions and metabolic pathways.  The studies highlighted here (Lyons et al. 2014, Saito et al. 2003, and Anbar, 2008) highlight the consequences for nutrient bioavailability, particularly nitrogen and phosphorus. 
+**Figure 2.2.18.** The redox conditions in Earth’s ocean play a central role in determining the availability of trace metals necessary for enzymatic functions and metabolic pathways.  The studies highlighted here (Lyons et al., 2014, Saito et al., 2003, and Anbar, 2008) highlight the consequences for nutrient bioavailability, particularly nitrogen and phosphorus. 
 
 These studies emphasize the importance of redox conditions in determining the availability of trace metals necessary for enzymatic functions and metabolic pathways. They highlight the consequences for nutrient bioavailability, particularly nitrogen and phosphorus.
 
@@ -186,7 +186,7 @@ The GOE, occurring around 2.4 billion years ago, marks the period when Earth's a
 
 **Figure 2.2.19.** The Evolution of Earth’s atmospheric oxygen content through time.  (Source and details, see Lyons et al. 2014).
 
-The rise in atmospheric oxygen led to increased oxygen levels in surface waters, which gradually mixed into deeper ocean layers. This process transformed ocean chemistry and enhanced the oxidative weathering of minerals, affecting nutrient availability and cycling. After the GOE, oxygen levels fluctuated for millions of years before stabilizing. These fluctuations impacted the balance of redox-sensitive elements (e.g., iron and sulfur) and influenced the surface-ocean exchange processes. The gradual increase in oxygen availability supported the evolution and diversification of eukaryotic life forms, which rely on oxygen for more efficient energy production.
+After the GOE, oxygen levels fluctuated for millions of years before stabilizing. These fluctuations impacted the balance of redox-sensitive elements (e.g., iron and sulfur) and influenced the surface-ocean exchange processes. The gradual increase in oxygen availability supported the evolution and diversification of eukaryotic life forms, which rely on oxygen for more efficient energy production.
 
 ### **2.2.4 Cycling of life and planet** 
 
@@ -196,20 +196,20 @@ The productivity of a biosphere is fundamentally linked to the availability of e
 
 ![A diagram of a biosphereDescription automatically generated][image20]
 
-**Figure 2.2.20.** Energy flow and nutrient cycling in a biosphere. Solar energy enters the ecosystem and is captured by producers (autotrophs) which support primar and secondary consumers through trophic interactions. Decomposition returns nutrients to the material/nutrient pool, which supplies materials for producer growth. The graphic shows how biosphere productivity is constrained by the availability of energy and essential materials, with energy flowing through the system and nutrients being recycled.
+**Figure 2.2.20.** Energy flow and nutrient cycling in a biosphere. Solar energy enters the ecosystem and is captured by producers (autotrophs) which support primary and secondary consumers through trophic interactions. Decomposition returns nutrients to the material/nutrient pool, which supplies materials for producer growth. The graphic shows how biosphere productivity is constrained by the availability of energy and essential materials, with energy flowing through the system and nutrients being recycled.
 
 #### ***2.2.4b Energy vs. Mass/Nutrient Limitations:*** 
 
-Terrestrial ecosystems are primarily limited by the availability of essential materials (e.g., nutrients like nitrogen and phosphorus). The energy from sunlight is usually abundant, but the availability of nutrients in the soil can restrict plant growth and productivity. 
 
 ![A map of the worldDescription automatically generated][image21]
 
+**Figure 2.2.21.** Terrestrial ecosystems are primarily limited by the availability of essential materials (e.g., nutrients like nitrogen and phosphorus). The energy from sunlight is usually abundant, but the availability of nutrients in the soil can restrict plant growth and productivity. 
 
 In contrast, aquatic ecosystems are often limited by energy availability. Sunlight penetration decreases with water depth, limiting the energy available for photosynthetic organisms. While nutrients may be more plentiful in certain areas (e.g., upwelling zones), the overall productivity is constrained by the energy reaching the ecosystem.
 
 ![A diagram of the atmosphere of the atmosphereDescription automatically generated with medium confidence][image22]
 
-**Figure 2.2.21** The export of organic matter to depth depletes the surface ocean of nutrients, causing the nutrients to accumulate in deep waters where there is no light (energy) available for photosynthesis.** Typical conditions in the subtropical ocean, as indicated by data collected at the Bermuda Atlantic Time-series Station in July, 2008. The thermocline (vertical temperature gradient) stratifies the upper water column. During this particular station occupation, the shallow wind-mixed surface layer is not well defined, presumably because of strong insolation and a lack of wind that allowed continuous stratification all the way to the surface. Very little sunlight penetrates deeper than ~100 m. New supply of the major nutrients N and P is limited by the slow mixing across the upper thermocline (showing here only the N nutrient nitrate, NO3-). Within the upper euphotic zone, the slow nutrient supply is completely consumed by phytoplankton in their growth. This growth leads to the accumulation of particulate organic carbon in the surface ocean, some of which is respired by bacteria, zooplankton, and other heterotrophs, and some of which is exported as sinking material. The deep chlorophyll maximum (DCM) occurs at the contact where there is adequate light for photosynthesis and yet significant nutrient supply from below. The DCM should not be strictly interpreted as a depth maximum in phytoplankton biomass, as the phytoplankton at the DCM have a particularly high internal chlorophyll concentration. The data shown here is made available the Bermuda Institute of Ocean Sciences (http://bats.bios.edu) and the Bermuda Bio Optics Project (http://www.icess.ucsb.edu/bbop/). Source: Sigman and Hain, 2012.
+**Figure 2.2.22.** The export of organic matter to depth depletes the surface ocean of nutrients, causing the nutrients to accumulate in deep waters where there is no light (energy) available for photosynthesis. Typical conditions in the subtropical ocean, as indicated by data collected at the Bermuda Atlantic Time-series Station in July, 2008. The thermocline (vertical temperature gradient) stratifies the upper water column. During this particular station occupation, the shallow wind-mixed surface layer is not well defined, presumably because of strong insolation and a lack of wind that allowed continuous stratification all the way to the surface. Very little sunlight penetrates deeper than ~100 m. New supply of the major nutrients N and P is limited by the slow mixing across the upper thermocline (showing here only the N nutrient nitrate, NO3-). Within the upper euphotic zone, the slow nutrient supply is completely consumed by phytoplankton in their growth. This growth leads to the accumulation of particulate organic carbon in the surface ocean, some of which is respired by bacteria, zooplankton, and other heterotrophs, and some of which is exported as sinking material. The deep chlorophyll maximum (DCM) occurs at the contact where there is adequate light for photosynthesis and yet significant nutrient supply from below. The DCM should not be strictly interpreted as a depth maximum in phytoplankton biomass, as the phytoplankton at the DCM have a particularly high internal chlorophyll concentration. The data shown here are made available by the Bermuda Institute of Ocean Sciences (http://bats.bios.edu) and the Bermuda Bio Optics Project (http://www.icess.ucsb.edu/bbop/). (Source: Sigman and Hain, 2012).
 
 #### ***2.2.4c Potential Abiotic Material Fluxes within Europa:*** 
 
@@ -217,7 +217,7 @@ On Europa, potential abiotic material fluxes include the transfer of nutrients a
 
 ![A diagram of different types of materialDescription automatically generated][image23]
 
-**Figure 2.2.23.** systems model of Europa showing the interconnected systems of material exchange, thermal inputs, and reservoir state, building from the physical processes depicted in Fig. 2.2.4. Such a framework, common in Earth systems science, can be used to understand the overarching dynamics and stability of the system. It also illustrates how an input or perturbation to one part of the system may have wide-ranging impacts to other parts of the satellite system. Sizing of arrows and boxes is not quantitative. Source: Vance et al. 2023. 
+**Figure 2.2.23.** A systems model of Europa showing the interconnected systems of material exchange, thermal inputs, and reservoir state, building from the physical processes depicted in Fig. 1.1.4. Such a framework, common in Earth systems science, can be used to understand the overarching dynamics and stability of the system. It also illustrates how an input or perturbation to one part of the system may have wide-ranging impacts to other parts of the satellite system. Sizing of arrows and boxes is not quantitative. Source: Vance et al., 2023. 
 
 ## **Level 3: Technical Insights and Case Studies**
 
@@ -233,7 +233,7 @@ On Europa, potential abiotic material fluxes include the transfer of nutrients a
 
 ### **2.3.3 Focus on Carbon**
 
-**Cometary and Planetesimal Contributions:** Comets and planetesimals deliver significant amounts of carbon and other volatiles to ocean worlds. For instance, findings from the Rosetta suggest cometary dust is rich in insoluble organic matter. Cometary material also contains a large fraction of carbon dioxide (CO<sub>2</sub>) and carbon monoxide (CO) influencing the redox properties of deep oceans.
+**Cometary and Planetesimal Contributions:** Comets and planetesimals deliver significant amounts of carbon and other volatiles to ocean worlds. For instance, findings from the Rosetta mission suggest cometary dust is rich in insoluble organic matter. Cometary material also contains a large fraction of carbon dioxide (CO<sub>2</sub>) and carbon monoxide (CO) influencing the redox properties of deep oceans.
 
 ![][image24]
 
@@ -247,7 +247,7 @@ Many candidate ocean worlds, like Uranian moons and dwarf planets, may host subs
 
 Modified from: [https://www.planetary.org/space-images/interiors-of-icy-bodies](https://www.planetary.org/space-images/interiors-of-icy-bodies)
 
-**Figure 2.3.2.** Motivation for the investigation of candidate ocean worlds, i.e., small ocean worlds with limited heat sources. These objects are likely to contain a significant amount of carbon (organic matter, carbon-bearing ices) and residual oceans with high solute concentrations. 
+**Figure 2.3.2.** Motivation for the investigation of candidate ocean worlds, i.e., small ocean worlds with limited heat sources. These objects are likely to contain a significant amount of carbon (organic matter, carbon-bearing ices), and residual oceans with high solute concentrations. 
 
 ![A diagram of the planetsDescription automatically generated][image26]
 
@@ -256,7 +256,7 @@ Modified from: [https://www.planetary.org/space-images/interiors-of-icy-bodies](
 
 ### **2.3.5 Case Study – Ceres** 
 
-Ceres, a dwarf planet in the asteroid belt, shows evidence of carbon in multiple forms (carbonates, organics, amorphous carbon, maybe graphite, and maybe also clathrates of CO<sub>2</sub> or CH<sub>4</sub>). Recent exposure of material rich in carbonate indicates ongoing subsurface processes possibly involving briny muds sources from the top of the rocky mantle. This points to a geochemical cycle that is one driver of dynamic habitability, i.e., evolution of Ceres’ habitability potential through time.  
+Ceres, a dwarf planet in the asteroid belt, shows evidence of carbon in multiple forms (carbonates, organics, amorphous carbon, maybe graphite, and maybe also clathrates of CO<sub>2</sub> or CH<sub>4</sub>). Recent exposure of material rich in carbonate indicates ongoing subsurface processes possibly involving briny muds sourced from the top of the rocky mantle. This points to a geochemical cycle that is one driver of dynamic habitability, i.e., evolution of Ceres’ habitability potential through time.  
 
 ![A diagram of a geochemical cycleDescription automatically generated][image27]
 
@@ -269,7 +269,7 @@ The evolution of icy bodies includes accretion, differentiation, and possible th
 
 ![A diagram of layers of iceDescription automatically generated][image28]
 
-**Figure 2.3.5.** Schematic evolution of small icy bodies, including the main reservoirs of carbon. These bodies may preserve a residual layer of liquid at present that is enriched in solutes and organic matter. 
+**Figure 2.3.5.** Schematic evolution of small icy bodies, including the main reservoirs of carbon. These bodies may preserve a residual layer of liquid at present, which is enriched in solutes and organic matter. 
 
 
 #### ***2.3.6a Metamorphism Plays a Major Role in Icy Body Evolution***
@@ -307,11 +307,11 @@ Clathrates, ice-like structures that trap gases, act as insulating materials in 
 
 #### ***2.3.6e Knowledge Gap: How is Organic Matter Distributed*** 
 
-Understanding how organic matter is distributed within icy bodies is crucial for assessing their habitability. Organic matter can be mixed with rock or exist separately, influencing the availability of carbon dioxide and other gasses in the ocean. Two models have been suggested (slide below). In Model 1, the bulk organic matter sinks with the rock; in Model 2, the bulk of the organics accumulate at the base of the hydrosphere.  
+Understanding how organic matter is distributed within icy bodies is crucial for assessing their habitability. Organic matter can be mixed with rock or exist separately, influencing the availability of carbon dioxide and other gases in the ocean. Two models have been suggested (figure below). In Model 1, the bulk organic matter sinks with the rock; in Model 2, the bulk of the organics accumulate at the base of the hydrosphere.  
 
 ![A diagram of a structureDescription automatically generated][image33]
 
-**Figure 2.3.10.** There has been little research about the distribution of accreted organic matter following the differentiation of a rocky core from an ice shell. This figure shows the two models that have been suggested in the literature (Neri et al., 2020 (left), Mckinnon et al., 2021 (right)). 
+**Figure 2.3.10.** There has been little research about the distribution of accreted organic matter following the differentiation of a rocky core from an ice shell. This figure shows the two models that have been suggested in the literature (Neri et al., 2020 [left]; Mckinnon et al., 2021 [right]). 
 
 ### **2.3.7 Ceres’ Evaporites were Sourced from Carbon-Rich Brines**
 
@@ -411,7 +411,7 @@ Understanding biogeochemical cycles on Earth and ocean worlds is crucial for com
 
 Anbar, A.D., 2008. OCEANS Elements and Evolution. Science 322, 1481-1483.
 
-Cawood, P.A., Hawkesworth, C.J., Dhuime, B., 2013. The continental record and the generation of continental crust. GEOLOGICAL SOCIETY OF AMERICA BULLETIN 125, 14-32.
+Cawood, P. A., Hawkesworth, C. J., & Dhuime, B. (2013). The continental record and the generation of continental crust. Geol. Soc. Am. Bull. _125_(1-2), 14-32. doi:10.1130/B30722.1
 
 Bahcall, J.N., Pinsonneault, M.H., Basu, S., 2001. Solar models: Current epoch and time dependences, neutrinos, and helioseismological properties. ASTROPHYSICAL JOURNAL 555, 990-1012.
 
@@ -425,7 +425,6 @@ Castillo‐Rogez, J., Weiss, B., Beddingfield, C., Biersteker, J., Cartwright, R
 
 Daswani, M. and Neveu, M. (2023). Compositions and interior structures of the large moons of Uranus and implications for future spacecraft observations. Journal of Geophysical Research: Planets, 128(1), p.e2022JE007432. doi:[10.1029/2022JE007432](https://doi.org/10.1029/2022JE007432)
 
-Cawood, P. A., Hawkesworth, C. J., & Dhuime, B. (2013). The continental record and the generation of continental crust. Geol. Soc. Am. Bull. _125_(1-2), 14-32. doi:10.1130/B30722.1
 
 Courville, S.W., Castillo-Rogez, J.C., Daswani, M.M., Gloesener, E., Choukroun, M. and O'Rourke, J.G., 2023. Timing and Abundance of Clathrate Formation Control Ocean Evolution in Outer Solar System Bodies: Challenges of Maintaining a Thick Ocean within Pluto. The Planetary Science Journal, 4(9), p.179. doi:[10.3847/PSJ/acf377](https://iopscience.iop.org/article/10.3847/PSJ/acf377)
 
@@ -439,7 +438,7 @@ Halevy, I., & Bachan, A. (2017). The geologic history of seawater pH. _Science, 
 
 Lyons, T.W., Reinhard, C.T., Planavsky, N.J., 2014. The rise of oxygen in Earth's early ocean and atmosphere. Nature 506, 307-315.
 
-Murray, B.I nteriors of icy bodies in the solar system (as of 2010), Space Image Library; [https://www.planetary.org/space-images/interiors-of-icy-bodies](https://www.planetary.org/space-images/interiors-of-icy-bodies)
+Murray, B. Interiors of icy bodies in the solar system (as of 2010), Space Image Library; [https://www.planetary.org/space-images/interiors-of-icy-bodies](https://www.planetary.org/space-images/interiors-of-icy-bodies)
 
 Néri, A., Guyot, F., Reynard, B. and Sotin, C., 2020. A carbonaceous chondrite and cometary origin for icy moons of Jupiter and Saturn. Earth and Planetary Science Letters, 530, p.115920. doi:[10.1016/j.epsl.2019.115920](https://doi.org/10.1016/j.epsl.2019.115920)
 
