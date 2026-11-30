@@ -10,7 +10,7 @@ Ocean Worlds research is inherently interdisciplinary and collaborative. It brin
 
 The Network for Ocean Worlds provides a natural forum for these diverse communities to connect, exchange ideas, and develop new collaborations. It is also a place where technology developers and instrument builders can engage directly with scientists working across these disciplines. Such interactions can inspire the next generation of science and technology missions, advancing our understanding of ocean worlds and expanding our ability to study them both remotely and in situ. Ultimately, these efforts will help us better understand the habitability of ocean worlds, their chemical environments, and the potential for signs of life beyond Earth.
 
-Given the breadth of scientific and engineering disciplines represented in Ocean Worlds research, this Field Guide is was written with the goal of providing an accessible, entry-level resource that provides foundational background and introduces emerging areas of study. It is designed to facilitate communication across disciplines, offering readers both new to the field and those already well-versed in particular aspects of Ocean Worlds research an opportunity to broaden their understanding and appreciate the connections between these diverse areas of inquiry.
+Given the breadth of scientific and engineering disciplines represented in Ocean Worlds research, this Field Guide was written with the goal of providing an accessible, entry-level resource that provides foundational background and introduces emerging areas of study. It is designed to facilitate communication across disciplines, offering readers both new to the field and those already well-versed in particular aspects of Ocean Worlds research an opportunity to broaden their understanding and appreciate the connections between these diverse areas of inquiry.
 
 The Ocean Worlds Field Guide grew out of a retreat of the Network for Ocean Worlds Steering Committee and the NOW early career cohort, Future Leaders for Ocean Worlds (FLOW), along with invited participants from other NASA Research Coordination Networks. The retreat was held in August 2023 at the Wrigley Marine Science Research Institute on Catalina Island, California. The scientific and technical presentations were organized into eight thematic modules spanning the breadth of Ocean Worlds research. These modules were designed to bring the community together, share expertise, and create opportunities for participants to learn from one another:
 
@@ -25,11 +25,11 @@ The Ocean Worlds Field Guide grew out of a retreat of the Network for Ocean Worl
 
 A ninth module was added as a collaborative team exercise in which participants worked together to identify suitable instrument packages for a potential mission to Ganymede. These nine modules, along with much of the scientific and technical content presented at the retreat, form the foundation of this Ocean Worlds Field Guide eBook.
 
-The content of this EBook is intended to provide enough information to grasp the subject material – with points to follow up reading through the peer-reviewed scientific literature. Each Module of the EBook is structured in which the content is organized into three levels. Level 1 introduces the topic and provides a broad overview; Level 2 takes a deeper dive into different key areas that the topic addresses, focusing on current topics of interest in Ocean Worlds science; Level 3 takes the reader into specific technical insights and case study examples of the subject.
+The content of this eBook is intended to provide enough information to grasp the subject material – with points to follow up reading through the peer-reviewed scientific literature. Each Module of the eBook is structured such that the content is organized into three levels. Level 1 introduces the topic and provides a broad overview; Level 2 takes a deeper dive into different key areas that the topic addresses, focusing on current topics of interest in Ocean Worlds science; Level 3 takes the reader into specific technical insights and case study examples of the subject.
 
 The OWFG is a living document, and will be edited on an approximately annual basis as new developments in the field emerge.
 
-In addition to the contributions of the module authors, whose names are listed with their respective sections, we are especially grateful to Marggy Chirivi, a master's student and NASA Headquarters intern in 2025, who served as the primary editor of the content across the various modules. Following additional editorial input from the NOW co-leads—Chris German, Shannon MacKenzie, Jackie Grebmeier, and Alison Murray—the eBook was drafted and assembled by NASA 2026 intern Dwan Jackson and NASA Research Coordination Network coordinator Willow Houck, under the guidance of Dr. Patrick Gray of the University of Maine. We acknowledge support by NASA for the Network for Ocean Worlds (NASA Awards 80NSSC24K0220 to AEM, the NOW retreat (22-TWSC22-00057), and NASA Awards 26-SMDSS26-0189 and NNH17ZDA003C to WHOI) in which the content of this EBook was prepared for.
+In addition to the contributions of the module authors, whose names are listed with their respective sections, we are especially grateful to Marggy Chirivi, a master's student and NASA Headquarters intern in 2025, who served as the primary editor of the content across the various modules. Following additional editorial input from the NOW co-leads—Chris German, Shannon MacKenzie, Jackie Grebmeier, and Alison Murray—the eBook was drafted and assembled by NASA 2026 intern Dwan Jackson and NASA Research Coordination Network coordinator Willow Houck, under the guidance of Dr. Patrick Gray of the University of Maine. We acknowledge support by NASA for the Network for Ocean Worlds (NASA Awards 80NSSC24K0220 to AEM, the NOW retreat (22-TWSC22-00057), and NASA Awards 26-SMDSS26-0189 and NNH17ZDA003C to WHOI), under which the content of this eBook was prepared for.
 
 We hope this Field Guide will serve as a valuable resource for the Ocean Worlds community, fostering interdisciplinary understanding, stimulating new collaborations, and inspiring the next generation of scientific discoveries and exploration of ocean worlds.
 
@@ -47,18 +47,18 @@ We hope this Field Guide will serve as a valuable resource for the Ocean Worlds 
 | Fischer, Andrew          | University of California, Santa Cruz      |
 | German, Chris            | Woods Hole Oceanographic Institution      |
 | Glass, Jennifer B.       | Georgia Tech                              |
-| Gray, Patrick, C.        | University of Maine                       |
+| Gray, Patrick C.         | University of Maine                       |
 | Grebmeier, Jacqueline M. | University of Maryland Center for Environmental Science|                 
-| Hand, Kevin P            | Jet Propulsion Laboratory                 |
+| Hand, Kevin P.           | Jet Propulsion Laboratory                 |
 | Hofgartner, Jason        | Southwest Research Institute              |
 | Houck, Willow M.         | NASA Ames Research Center                 |
 | Hurford, Terry           | NASA Goddard Spaceflight Center           |
 | Jackson, Dwan M.         | NASA Goddard Spaceflight Center           |
 | Johnson-Finn, Kristin    | Rensselaer Polytechnic Institute          |
-| Kang , Wanying           | Massachusetts Institution of Technology   |
+| Kang, Wanying            | Massachusetts Institute of Technology     |
 | Lawrence, Justin D.      | Honeybee Robotics                         |
 | Lyons, Tim               | University of California, Riverside       |
-| MacKenzie, Shannon       | John's Hopkins Applied Physics Laboratory |
+| MacKenzie, Shannon       | Johns Hopkins Applied Physics Laboratory  |
 | McCarthy, Christine      | Columbia University                       |
 | McCollom, Tom            | University of Colorado, Boulder           |
 | Murray, Alison           | Desert Research Institute                 |
