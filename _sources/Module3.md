@@ -2,7 +2,7 @@
 
 **Authors**
 
-**Alfonso Davila, Shannon MacKenzie, Laura Rodriguez, Marggy Chiviri**
+**Alfonso Davila, Shannon MacKenzie, Laura Rodriguez, Marggy Chirivim**
 
 The search for evidence of life beyond Earth is one of humanity's most profound scientific pursuits. Module 3, "Strategies for Life Detection," explores the challenges, methodologies, and potential destinations involved in this quest. This module also addresses Earth-centric biases that shape our assumptions about life, advocating for a more inclusive approach to identifying extraterrestrial life forms.
 

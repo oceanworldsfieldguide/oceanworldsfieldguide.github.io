@@ -2,7 +2,7 @@
 
 **Authors**
 
-**Don Blankenship, Terry Hurford, Natalie Wolfenbarger, Justin Lawrence, Marggy Chiviri**
+**Don Blankenship, Terry Hurford, Natalie Wolfenbarger, Justin Lawrence, Marggy Chirivi**
 
 Europa, one of Jupiter's four Galilean moons, stands out in the quest to find extraterrestrial life within our solar system. Europa is believed to harbor a global salty ocean beneath an icy crust that is estimated to be kilometers to tens of kilometers thick. This module focuses on processes hypothesized for Europa's ice shell, drawing parallels to processes found in Earth's ice-covered regions. In preparation for testing these hypotheses, cryospheric processes are discussed through the lens of the Radar for Europa Assessment and Sounding: Ocean to Near Surface (REASON) instrument on NASA's Europa Clipper mission. Building on a rich heritage of ice-penetrating radar investigations on Earth, REASON is uniquely capable of directly probing Europa's ice shell to study cryospheric processes that govern material exchange between the surface, ice shell, and ocean.
 

@@ -2,7 +2,7 @@
 
 **Authors**
 
-**Krista M. Soderlund**, **Andrew T. Fisher**, **Justin Lawrence**, **Marggy Chiviri**
+**Krista M. Soderlund**, **Andrew T. Fisher**, **Justin Lawrence**, **Marggy Chirivi**
 
 Module 4 explores the dynamic systems governing oceanic processes on Earth and icy worlds. It considers two components, each addressing critical oceanographic processes and their relevance to planetary science: 1) circulation and processes in the liquid ocean and 2) fluid circulation into, through, and out of a silicate interior.
 

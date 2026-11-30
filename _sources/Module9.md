@@ -2,7 +2,7 @@
 
 **Authors**
 
-**M.J. Malaska, J. Hofgartner, M. Chiviri**
+**M.J. Malaska, J. Hofgartner, M. Chirivi**
 
 ## **Introduction - Team Exercise**
 

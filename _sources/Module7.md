@@ -2,7 +2,7 @@
 
 **Authors**
 
-**Heidi Dierssen, Kevin Hand, Patrick Gray, Kelsey Bisson, Marggy Chiviri**
+**Heidi Dierssen, Kevin Hand, Patrick Gray, Kelsey Bisson, Marggy Chirivi**
 
 Module 7 delves into the various missions and technologies used to study both Earth's oceans and discusses how they might be useful at other worlds. This module highlights the methodologies, challenges, and technological advancements in remote sensing and in situ measurements. Interdisciplinary approaches and innovative solutions are critically important to overcome the unique challenges of studying environments on both Earth and other ocean worlds.
 

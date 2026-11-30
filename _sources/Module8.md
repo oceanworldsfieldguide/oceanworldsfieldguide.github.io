@@ -2,7 +2,7 @@
 
 **Authors**
 
-**Christine McCarthy, Tom McCollom, Kristin Johnson-Finn, Kirt Robinson, Vishaal Singh, Marggy Chiviri**
+**Christine McCarthy, Tom McCollom, Kristin Johnson-Finn, Kirt Robinson, Vishaal Singh, Marggy Chirivi**
 
 Module 8 provides a comprehensive exploration of the experimental approaches and methodologies that advance our understanding of ocean worlds, such as icy moons and other extraterrestrial environments. This module emphasizes the integration of observational data, theoretical modeling, and laboratory experiments to decipher the complex processes that govern these alien oceans.
 

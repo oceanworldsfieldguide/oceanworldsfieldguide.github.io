@@ -2,7 +2,7 @@
 
 **Authors**
 
-**Julie Castillo, Tim Lyons, Mariam Naseem, Elizabeth Spiers, Marggy Chiviri**
+**Julie Castillo, Tim Lyons, Mariam Naseem, Elizabeth Spiers, Marggy Chirivi**
 
 Biogeochemical cycles are essential processes that regulate the flow of nutrients and energy through ecosystems. This module examines the pathways of nutrient cycling, the origin of life scenarios, and the influence of ocean chemistry on Earth and ocean worlds such as Europa and Enceladus. By understanding these cycles on Earth, we gain insights into how similar processes may operate on other celestial bodies and increase their habitability potential. The module integrates lessons from early Earth with current data from space missions and laboratory studies to explore how biogeochemical cycles can sustain habitability in diverse environments.
 

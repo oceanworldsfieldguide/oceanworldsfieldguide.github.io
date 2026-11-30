@@ -2,7 +2,7 @@
 
 **Authors** 
 
-**Wanying Kang, Andy Ridgwell, Tucker Ely, Christopher German, Marggy Chiviri**
+**Wanying Kang, Andy Ridgwell, Tucker Ely, Christopher German, Marggy Chirivi**
 
 ## **Level 1: Foundational Concepts and Basic Information**
 
