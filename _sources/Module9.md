@@ -6,7 +6,7 @@
 
 ## **Introduction - Team Exercise**
 
-Unlike the preceding modules in this handbook, Module 9 describes the planning for and outcomes from a Team Exercise that was developed for participants in the in person NOW retreat held on Catalina Island in late Summer, 2023. The goal of the team exercise was for the participants to apply all of the information and knowledge they had gained from the preceding modules (1-8) and harness them to plan for NASA mission that would search for extant life on Ganymede. The participants were divided into eight teams which, prior to the workshop, had been carefully selected and balanced based on the skills and experience levels of the participants. We tried to ensure that every team included at least one member with expertise/experience in each of the following fields: astrobiology, mission planning, instrumentation, chemistry, microbiology, and planetary geology. The teams' members were identified early in the workshop to provide the opportunity for familiarization with each other, and the mission scenario was also presented during the initial session of the retreat. Over the ensuing days, the teams had specific meeting times set aside so that they could plan and discuss not only the instrument packages they might select, but also the specific signals that they would choose to convince the broader scientific community that they had detected extant life. At the end of the workshop, the different teams presented a concise set of slides with their proposed instrument packages and their selections on what should constitute convincing data for the confirmation of extant life, followed by audience questions and feedback. The different teams' results, in aggregate, provided a snapshot of community knowledge and the current state-of-the-art of astrobiology instrumentation within the field of Ocean Worlds investigaions. It also provided valuable information on strategies and needs to develop the next generation of astrobiological instrumentation.
+Unlike the preceding modules in this handbook, Module 9 describes the planning for and outcomes from a Team Exercise that was developed for participants in the in-person NOW retreat held on Catalina Island in late Summer, 2023. The goal of the team exercise was for the participants to apply all of the information and knowledge they had gained from the preceding modules (1-8) and harness them to plan for a NASA mission that would search for extant life on Ganymede. The participants were divided into eight teams which, prior to the workshop, had been carefully selected and balanced based on the skills and experience levels of the participants. We tried to ensure that every team included at least one member with expertise/experience in each of the following fields: astrobiology, mission planning, instrumentation, chemistry, microbiology, and planetary geology. The teams' members were identified early in the workshop to provide the opportunity for familiarization with each other, and the mission scenario was also presented during the initial session of the retreat. Over the ensuing days, the teams had specific meeting times set aside so that they could plan and discuss not only the instrument packages they might select, but also the specific signals that they would choose to convince the broader scientific community that they had detected extant life. At the end of the workshop, the different teams presented a concise set of slides with their proposed instrument packages and their selections on what should constitute convincing data for the confirmation of extant life, followed by audience questions and feedback. The different teams' results, in aggregate, provided a snapshot of community knowledge and the current state-of-the-art of astrobiology instrumentation within the field of Ocean Worlds investigations. It also provided valuable information on strategies and needs to develop the next generation of astrobiological instrumentation.
 
 ## **Level 1: Foundational Concepts and Basic Information**
 
@@ -14,9 +14,9 @@ Unlike the preceding modules in this handbook, Module 9 describes the planning f
 
 Each team was presented with the same challenge:
 
-"_Recent discoveries suggest that there might be a location on Ganymede with the best chance to find extant life. A new surface mission has been planned that will target that location. The mission has a drill that will deliver an unconsolidated icy sample from appropriate depth to your lander._
+"_Recent discoveries suggest that there might be a location on Ganymede with the best chance to find extant life. A new surface mission has been planned that will target that location. The mission has a drill that will deliver an unconsolidated icy sample from an appropriate depth to your lander._
 
-_Your Team is tasked with selecting an instrument suite that will provide the best evidence for detecting extant life. Your team goal is to create an instrument suite composed of no more than 3 instruments from past or current flight missions (Perseverance, Curiosity), or very advanced planned missions (Rosalind Franklin, Dragonfly, and Europa lander) but not any advancements beyond the described or strawman payloads for those missions. (The instrument list is detailed in the slide below). Your team is also tasked with presenting the raw data (peaks, signals, graphs, etc.) from your chosen instrument package that will convincingly demonstrate to the scientific community that you have found extant life._
+_Your team is tasked with selecting an instrument suite that will provide the best evidence for detecting extant life. Your team goal is to create an instrument suite composed of no more than 3 instruments from past or current flight missions (Perseverance, Curiosity), or very advanced planned missions (Rosalind Franklin, Dragonfly, and Europa lander) but not any advancements beyond the described or strawman payloads for those missions. (The instrument list is detailed in the slide below). Your team is also tasked with presenting the raw data (peaks, signals, graphs, etc.) from your chosen instrument package that will convincingly demonstrate to the scientific community that you have found extant life._
 
 _Other constraints are that instrument chaining (advanced integration beyond what has already flown) is not allowed, but co-boresighting to the same sample is allowed. Another key constraint is that optical instruments are not allowed to look at scales larger than 5x5 pixels at any resolution (thus, no smiley faces, no diatom morphologies, etc.)._ "
 
@@ -24,10 +24,10 @@ _Other constraints are that instrument chaining (advanced integration beyond wha
 
 ![][image1]
 
-"Your team's output will be a 5 minute presentation to make your case and sell your instrument suite and data output. You will have a maximum of 5 slides. Key elements of that slide package are :
+"Your team's output will be a 5-minute presentation to make your case and sell your instrument suite and data output. You will have a maximum of 5 slides. Key elements of that slide package are:
 
 - Selected 3 instrument suite
-- Graphs or plots of raw signals that would provide the best evidence for extant life detection. (Example: if your team claims to find ATP with a Raman spectrometer, your team needs to show the signals in the expected spectrum that support claim for ATP).
+- Graphs or plots of raw signals that would provide the best evidence for extant life detection. (Example: if your team claims to find ATP with a Raman spectrometer, your team needs to show the signals in the expected spectrum that support the claim for ATP).
 - Describe data interpretation: How do you know what you know?
 - Detail possible confounders, alternative explanations to extant life
 
@@ -37,7 +37,7 @@ This was the challenge set out to all the teams. Timing of the workflow was as d
 
 ## **Level 2: Detailed Exploration and Advanced Understanding**
 
-Teams were established and their challenge presented on Day 1 of the retreat which included scheduled time on following days for each team to meet and discuss ideas amongst themselves as the rest of the workshopunfolded and an increasing breadth of information was provided. In addition to the scheduled "Module 9" work periods, the teams were also free to gather and discuss informally throughout the unscheduled portions of the workshop, over dinner, during free time, etc. There were no explicit rules regarding communication between teams. (But in a true competitive environment, this would be limited.)
+Teams were established and their challenge presented on Day 1 of the retreat which included scheduled time on following days for each team to meet and discuss ideas amongst themselves as the rest of the workshop unfolded and an increasing breadth of information was provided. In addition to the scheduled "Module 9" work periods, the teams were also free to gather and discuss informally throughout the unscheduled portions of the workshop, over dinner, during free time, etc. There were no explicit rules regarding communication between teams. (But in a true competitive environment, this would be limited.)
 
 The formal schedule of the exercise was as follows:
 
@@ -63,15 +63,15 @@ Exercise Part C: Post-presentation discussion
 
 ### **9.3.1 Instrument Choices of the Different Teams**
 
-A summary of the instrument suites provided by the different teams are provided below. The teams have been regrouped in this schematic, relative to the order of presentations, to better illustrate where commonalities between instrument packages emerged across teams. Boxes show the different instruments selected, some of which have been colorized to show commonality between groups. Orange boxes (top row) show the Dragonfly MS (DraMS); Peach-colored boxes (3rd row) are for the Phoenix MECA-AFM or WCL instruments; Yellowboxes (2nd row) represent the Viking "Labelled Release" experiment (Viking LR) with suggested modifications of feedstock and analysis indicated; Purple boxes (Row 2) are for the SHERLOC (Deep UV fluorescence Raman mapping system) instrument on Persevarance; Blue boxes represent the Supercam (LIBS Raman system), also on Perseverance.
+A summary of the instrument suites provided by the different teams is provided below. The teams have been regrouped in this schematic, relative to the order of presentations, to better illustrate where commonalities between instrument packages emerged across teams. Boxes show the different instruments selected, some of which have been colorized to show commonality between groups. Orange boxes (top row) show the Dragonfly MS (DraMS); Peach-colored boxes (3rd row) are for the Phoenix MECA-AFM or WCL instruments; Yellow boxes (2nd row) represent the Viking "Labelled Release" experiment (Viking LR) with suggested modifications of feedstock and analysis indicated; Purple boxes (Row 2) are for the SHERLOC (Deep UV fluorescence Raman mapping system) instrument on Perseverance; Blue boxes represent the Supercam (LIBS Raman system), also on Perseverance.
 
 ![][image2]
 
 ## **Synthesis & Future Directions**
 
-The majority of the teams selected a state-of-the art mass spectrometer \[MS\] system for chemical analysis (DraMS or MOMA).
+The majority of the teams selected a state-of-the-art mass spectrometer \[MS\] system for chemical analysis (DraMS or MOMA).
 
-Surprisingly, nearly half of the teams also selected the Viking mission "Labelled-Release" experiment - albeit with suggested improvements and modifications..
+Surprisingly, nearly half of the teams also selected the Viking mission "Labeled Release" experiment - albeit with suggested improvements and modifications.
 
 Half of the teams also selected the Phoenix mission MECA suite (most for the wet chemistry laboratory \[WCL\] but one team also selected the atomic force microscope \[AFM\] component). Interestingly, while Phoenix was not an astrobiology mission, it provided a testbed for a key astrobiological instrument. This reflected a paraphrased comment from an earlier presentation by Alfonso Davila: "Do not launch an astrobiology mission, you will only be disappointed in the (ambiguous) results."
 
@@ -81,7 +81,7 @@ If an additional instrument were allowed as part of the package, given a choice 
 
 There is a need to:
 
-- Advance the state-of-the-art of chemical analysis, specifically planetary \[separation, or even multistage\] mass spectrometry. For future instrument development, key improvements should be pursued in all of:
+- Advance the state-of-the-art of chemical analysis, specifically planetary \[separation, or even multi-stage\] mass spectrometry. For future instrument development, key improvements should be pursued in all of:
 - derivatization
 - separation resolution
 - mass resolution
@@ -92,7 +92,7 @@ There is a need to:
 
 ## **Concluding Remarks**
 
-Overall this was a fun and useful, thought-provoking exercise. Looking forward, it could be presented to an advanced graduate student course as well as at future workshops. It could equally provide an interesting topic for discussion less formally, around a dinner table or campfire at a conference / retreat.
+Overall, this was a fun and useful, thought-provoking exercise. Looking forward, it could be presented to an advanced graduate student course as well as at future workshops. It could equally provide an interesting topic for discussion less formally, around a dinner table or campfire at a conference / retreat.
 
 With additional time, future iterations could allow designated teams to review and critique other teams' proposals, with each original team then having time to respond to those critiques. This would likely require a full week-long workshop (and additional time commitment), but in a different context, it could be adapted into a useful student exercise - one that would include simulating a formal review process.
 
