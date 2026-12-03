@@ -205,7 +205,7 @@ The productivity of a biosphere is fundamentally linked to the availability of e
 
 **Figure 2.2.21.** Terrestrial ecosystems are primarily limited by the availability of essential materials (e.g., nutrients like nitrogen and phosphorus). The energy from sunlight is usually abundant, but the availability of nutrients in the soil can restrict plant growth and productivity. 
 
-In contrast, aquatic ecosystems are often limited by energy availability. Sunlight penetration decreases with water depth, limiting the energy available for photosynthetic organisms. While nutrients may be more plentiful in certain areas (e.g., upwelling zones), the overall productivity is constrained by the energy reaching the ecosystem.
+In the ocean, light and nutrients are separated vertically. Sunlight is available only in the upper ~100-200m, while sinking organic matter carries nutrients to the dark deep ocean. As a result, productivity across much of the ocean is limited by the supply of nutrients such as nitrogen, phosphorus, and iron to the sunlit layer, while light limitation dominates at depth and in polar winter.
 
 ![A diagram of the atmosphere of the atmosphereDescription automatically generated with medium confidence][image22]
 

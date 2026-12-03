@@ -18,7 +18,9 @@ By addressing foundational concepts, advanced methodologies, and future directio
 
 The search for evidence of life beyond Earth faces important challenges. Some challenges are technological, other challenges are programmatic, and others stem from the fact that life on Earth represents the only example of life we can study. Some of these challenges are briefly summarized below.
 
-**Earth-Centric Bias:** Earth-centric bias refers to the tendency to use Earth-based life as the reference point for searching for life elsewhere, which can limit our understanding of what forms life might take in different environments. This bias poses a challenge because life on other planets or moons may not rely on the same biochemical processes or environmental conditions. By focusing too narrowly on life as we know it, we risk overlooking or misinterpreting evidence of life that may exist in forms fundamentally different from terrestrial organisms.
+**Earth-Centric Bias:** Earth-centric bias refers to the tendency to use Earth-based life as the reference point for searching for life elsewhere, which can limit our understanding of what forms life might take in different environments. This bias poses a challenge because life on other planets or moons may not rely on the same biochemical processes or environmental conditions. By focusing too narrowly on life as we know it, we risk overlooking or misinterpreting evidence of life that may exist in forms fundamentally different from terrestrial organisms. 
+
+**Earth as a Testbed:** Although Earth-based assumptions can bias the search for life, Earth is also the only place where life detection methods can be tested against known answers. Other modules in this series explore relevant Earth examples, including chemistry that can resemble the products of life without involving life (Modules 1, 2, and 8), methods for detecting microbial life in the ocean (Module 7), and Earth environments that serve as analogs for ocean world seafloors and ice shells (Modules 4 and 5).
 
 
 ![][image1]
