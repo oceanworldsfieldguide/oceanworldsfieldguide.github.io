@@ -73,5 +73,7 @@ We hope this Field Guide will serve as a valuable resource for the Ocean Worlds 
 | Vance, Steven D.         | Jet Propulsion Laboratory                 |
 | Wolfenbarger, Natalie S. | Los Alamos National Laboratory            |
 
+<!--
 ```{tableofcontents}
 ```
+-->
