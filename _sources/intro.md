@@ -66,7 +66,7 @@ We hope this Field Guide will serve as a valuable resource for the Ocean Worlds 
 | Pietro, Kathryn          | Woods Hole Oceanographic Institution      |
 | Ridgwell, Andy           | University of California, Riverside       |
 | Robinson, Kirtland J.    | Arizona State University, Blue Marble     |
-| Rodriguez, Laura         | NASA Johnson Space Center                 |
+| Rodriguez, Laura         | Lunar and Planetary Institute/USRA        |
 | Singh, Vishaal           | Southwest Research Institute              |
 | Soderlund, Krista        | University of Texas at Austin             |
 | Spiers, Elizabeth        | University of Texas at Austin, Woods Hole Oceanographic Institute               |
