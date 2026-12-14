@@ -2,7 +2,7 @@
 
 ##### **The Ocean Worlds Field Guide**
 
-**Edited by** Marggy Chirivi, Chris German, Shannon MacKenzie, Jacqueline M. Grebmeier, Alison E. Murray. **Published by** Willow Houck, Dwan Jackson, and Patrick Gray. **First Edition: November 2026**
+**Edited by** Marggy Chirivi, Chris German, Shannon MacKenzie, Jacqueline M. Grebmeier, and Alison E. Murray. **Published by** Willow Houck, Dwan Jackson, and Patrick Gray. **First Edition: November 2026**
 
 **The Ocean Worlds Field Guide (OWFG)** was envisioned several years ago by the co-leads of NASA's Research Coordination Network, the Network for Ocean Worlds (NOW). The goal was to create a broad, accessible overview of the emerging field of Ocean Worlds Science and Technology—one that would serve as a useful resource for both newcomers and those already actively engaged in the field.
 
@@ -36,41 +36,41 @@ We hope this Field Guide will serve as a valuable resource for the Ocean Worlds 
 
 | Contributors             | Affiliations                              |
 | ------------------------ | ----------------------------------------- |
-| Bisson, Kelsey           | NASA                                      |
-| Blankenship, Donald      | University of Texas, Austin               |
-| Castillo-Rogez, Julie    |                                           |
-| Chirivi, Marggy          |                                           |
-| Davila, Alfonso          | NASA Ames                                 |
+| Bisson, Kelsey           | NASA Headquarters, Earth Science Division |
+| Blankenship, Donald      | University of Texas at Austin             |
+| Castillo-Rogez, Julie    | Arizona State University                  |
+| Chirivi, Marggy          | NASA Headquarters Intern, 2025            |
+| Davila, Alfonso          | NASA Ames Research Center                 |
 | Dierssen, Heidi          | University of Connecticut                 |
 | Elkassas, Sabrina        | Penn State University                     |
 | Ely, Tucker              | 39 Alpha Research                         |
-| Fischer, Andrew          | University of California, Santa Cruz      |
+| Fischer, Andrew          | University of California, Santa Cruz, Earth and Planetary Sciences Department        |
 | German, Chris            | Woods Hole Oceanographic Institution      |
-| Glass, Jennifer B.       | Georgia Tech                              |
+| Glass, Jennifer B.       | Georgia Institute of Technology           |
 | Gray, Patrick C.         | University of Maine                       |
 | Grebmeier, Jacqueline M. | University of Maryland Center for Environmental Science|                 
 | Hand, Kevin P.           | Jet Propulsion Laboratory                 |
 | Hofgartner, Jason        | Southwest Research Institute              |
 | Houck, Willow M.         | NASA Ames Research Center                 |
 | Hurford, Terry           | NASA Goddard Spaceflight Center           |
-| Jackson, Dwan M.         | NASA Goddard Spaceflight Center           |
+| Jackson, Dwan M.         | NASA Goddard Spaceflight Center Intern    |
 | Johnson-Finn, Kristin    | Rensselaer Polytechnic Institute          |
 | Kang, Wanying            | Massachusetts Institute of Technology     |
 | Lawrence, Justin D.      | Honeybee Robotics                         |
 | Lyons, Tim               | University of California, Riverside       |
 | MacKenzie, Shannon       | Johns Hopkins Applied Physics Laboratory  |
-| McCarthy, Christine      | Columbia University                       |
+| McCarthy, Christine      | Lamont-Doherty Earth Observatory of Columbia University                       |
 | McCollom, Tom            | University of Colorado, Boulder           |
 | Murray, Alison           | Desert Research Institute                 |
 | Naseem, Mariam           | University of Maryland                    |
 | Pietro, Kathryn          | Woods Hole Oceanographic Institution      |
 | Ridgwell, Andy           | University of California, Riverside       |
-| Robinson, Kirt J.        | Blue Marble                               |
+| Robinson, Kirtland J.    | Arizona State University, Blue Marble     |
 | Rodriguez, Laura         | NASA Johnson Space Center                 |
 | Singh, Vishaal           | Southwest Research Institute              |
-| Soderlund, Krista        | University of Texas, Austin               |
-| Spiers, Elizabeth        | University of Texas, Austin               |
-| Vance, Steven D.         | Jet Propulsion Laboratory                 |
+| Soderlund, Krista        | University of Texas at Austin             |
+| Spiers, Elizabeth        | University of Texas at Austin, Woods Hole Oceanographic Institute               |
+| Vance, Steven D.         | Jet Propulsion Laboratory, California Institute of Technology                 |
 | Wolfenbarger, Natalie S. | Los Alamos National Laboratory            |
 
 <!--
