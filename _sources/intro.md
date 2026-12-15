@@ -59,18 +59,14 @@ We hope this Field Guide will serve as a valuable resource for the Ocean Worlds 
 | Lyons, Tim               | University of California, Riverside       |
 | MacKenzie, Shannon       | Johns Hopkins Applied Physics Laboratory  |
 | McCarthy, Christine      | Lamont-Doherty Earth Observatory of Columbia University                       |
-| McCollom, Tom            | University of Colorado, Boulder           |
 | Murray, Alison           | Desert Research Institute                 |
 | Naseem, Mariam           | University of Maryland                    |
 | Pietro, Kathryn          | Woods Hole Oceanographic Institution      |
-| Ridgwell, Andy           | University of California, Riverside       |
 | Robinson, Kirtland J.    | Arizona State University, Blue Marble     |
 | Rodriguez, Laura         | Lunar and Planetary Institute/USRA        |
-| Singh, Vishaal           | Southwest Research Institute              |
 | Soderlund, Krista        | University of Texas at Austin             |
 | Spiers, Elizabeth        | University of Texas at Austin, Woods Hole Oceanographic Institute               |
 | Vance, Steven D.         | Jet Propulsion Laboratory, California Institute of Technology                 |
-| Wolfenbarger, Natalie S. | Los Alamos National Laboratory            |
 
 <!--
 ```{tableofcontents}
