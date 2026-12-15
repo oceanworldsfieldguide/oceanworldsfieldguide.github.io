@@ -58,6 +58,7 @@ We hope this Field Guide will serve as a valuable resource for the Ocean Worlds 
 | Lawrence, Justin D.      | Honeybee Robotics                         |
 | Lyons, Tim               | University of California, Riverside       |
 | MacKenzie, Shannon       | Johns Hopkins Applied Physics Laboratory  |
+| Malaska, Michael         | Blue Marble Space                         |
 | McCarthy, Christine      | Lamont-Doherty Earth Observatory of Columbia University                       |
 | Murray, Alison           | Desert Research Institute                 |
 | Naseem, Mariam           | University of Maryland                    |
